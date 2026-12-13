@@ -135,3 +135,13 @@ If a task requires changes outside its defined scope, explain the reason before 
 - Do not update this file without explicit approval.
 
 Correctness, data integrity, and upstream compatibility take precedence over implementation speed.
+
+## 13. Code formatting and file conventions
+
+- Use LF line endings for all new text files unless otherwise specified in .gitattributes.
+- Preserve the existing line endings of upstream source files.
+- Never introduce unrelated line-ending changes.
+- Use UTF-8 encoding for new text files.
+- Preserve the existing code style of upstream files.
+- Do not perform unrelated formatting or whitespace changes.
+- Do not apply repository-wide formatting or line-ending normalization without explicit approval.

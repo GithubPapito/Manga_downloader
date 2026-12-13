@@ -1,0 +1,15 @@
+.venv*/
+venv/
+/build/
+/dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+chrome_profile/
+cookies.json
+.env
+*.tmp
+*.temp
+*.log
+*~
